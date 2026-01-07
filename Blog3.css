@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(136, 135, 135); /* background image */
+    background-size: cover;      /* image covers full screen */
+}
+h1 {
+    color: rgb(0, 0, 0);               /* white text color */
+    text-align: left;         /* left alignment */
+    font-family: 'Arial', sans-serif; /* font style */
+    margin-top: 50px;          /* top margin */
+
+    
+}
+
+h2 {
+    color: rgb(34, 34, 34);                   /* white text color */
+    font-family: 'Arial', sans-serif; /* font style */
+    margin-top: 30px;          /* top margin */
+
+    
+}
+
+h3 {
+    color: rgb(34, 34, 34);                /* white text color */
+    font-family: 'Arial', sans-serif; /* font style */
+    margin-top: 20px;          /* top margin */
+}
